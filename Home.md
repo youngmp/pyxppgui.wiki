@@ -4,4 +4,5 @@ TODO:
 * Add terminal inputs:
   * filename input
   * verbose mode for xpp output error
-* make xpp terminal output visible in data tab
+* Make xpp terminal output visible in data tab
+* Add dialogue box to add additional plot options via code + option to export plot code.
